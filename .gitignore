@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.pkl
+
+# Secrets / data
+users.json
+orders.json
+shops.json
+orders.xlsx
+
+# IDE
+.idea/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Uploads
+static/uploads/
+
+# Environment secrets
+.env
